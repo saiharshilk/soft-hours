@@ -373,7 +373,7 @@ export const site = {
   },
 
   footer: {
-    credit: { en: "Website concept by Sai Konchada" } satisfies L,
+    credit: { en: "Website concept by Sai Konchada · Design sample, not the official website" } satisfies L,
   },
 } as const;
 
