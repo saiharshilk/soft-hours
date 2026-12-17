@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useReducedMotion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { site } from "@/content/site";
 import { t } from "@/lib/i18n";
 import { SectionTitle } from "@/components/Seal";

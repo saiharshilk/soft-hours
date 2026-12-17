@@ -1,7 +1,8 @@
 "use client";
 
 import { useRef } from "react";
-import { m, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { m, useScroll, useTransform } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { site } from "@/content/site";
 import { t } from "@/lib/i18n";
 import { FlowerFrame } from "@/components/FlowerWindow";
